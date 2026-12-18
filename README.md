@@ -4,14 +4,14 @@
 
 **Technical Account Manager | Enterprise Data Security | Application Engineering**
 
-I spent more than four years supporting enterprise DLP customers at GTB Technologies. I contributed to international detection packages, documentation and training. My recent work on Frontline Command Center has given me the opportunity to apply that background to a real business application.
+For more than four years, I gave technical support to enterprise DLP customers at GTB Technologies. I contributed to international detection packages, documentation and customer training. Now I use that experience to build Frontline Command Center, a real business application.
 
 [LinkedIn](https://www.linkedin.com/in/hashim-m-9590031aa/) · [GitHub](https://github.com/pgpguru) · [Frontline Automotive](https://flautony.com/)
 
 
 ## Professional focus
 
-- **Data security:** DLP, sensitive data classification, international compliance packages, and AI-assisted regex development covering 150+ countries (my reported contribution).
+- **Data security:** DLP, sensitive data classification, international compliance packages, and AI-assisted regex development for 150+ countries (my reported contribution).
 - **Technical innovation:** Full-stack applications, secure workflows, structured AI outputs, and business automation.
 - **Customer enablement:** Technical escalations, knowledge base development, instructional videos, and customer training.
 
@@ -45,4 +45,4 @@ I am interested in enterprise data security, technical account management, and r
 *Public project descriptions exclude client records, proprietary detection rules, credentials, and internal security findings.*
 
 
-Frontline includes an interactive illustration of its multimodal AI and SerpApi-assisted preliminary estimating workflow. The demonstration uses no live customer data or paid API calls.
+The Frontline case study shows how the platform uses multimodal AI and SerpApi to prepare preliminary estimates. The demonstration uses no live customer data and no paid API calls.
